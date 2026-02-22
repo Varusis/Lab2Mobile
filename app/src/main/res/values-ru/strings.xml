@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ЛАБ2</string>
+    <string name="next">Вперед</string>
+    <string name="previous">Назад</string>
+
+    <string name="art1_title">Девушка с жемчужной серёжкой</string>
+    <string name="art1_artist">Ян Вермеер</string>
+    <string name="art1_year">1665</string>
+
+    <string name="art2_title">Подсолнухи</string>
+    <string name="art2_artist">Винсент ван Гог</string>
+    <string name="art2_year">1888</string>
+
+    <string name="art3_title">Крик</string>
+    <string name="art3_artist">Эдвард Мунк</string>
+    <string name="art3_year">1893</string>
+</resources>

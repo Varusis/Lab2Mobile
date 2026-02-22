@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">lab2</string>
+    <string name="app_name">LAB2</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="art1_title">Girl with a Pearl Earring</string>
+    <string name="art1_artist">Johannes Vermeer</string>
+    <string name="art1_year">1665</string>
+
+    <string name="art2_title">Sunflowers</string>
+    <string name="art2_artist">Vincent van Gogh</string>
+    <string name="art2_year">1888</string>
+
+    <string name="art3_title">The Scream</string>
+    <string name="art3_artist">Edvard Munch</string>
+    <string name="art3_year">1893</string>
 </resources>
